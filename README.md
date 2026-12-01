@@ -8,7 +8,24 @@ It's the widget board from [Mirmire](https://github.com/Mirmire-Launcher/mirmire
 ## Download
 
 Get the latest APK from [Releases](https://github.com/Mirmire-Launcher/mirmire-dashboard/releases/latest) and
-install it. Android 8.0 or newer.
+install it. Android 8.0 or newer. Android may ask you to allow installs from your browser or file manager the first
+time.
+
+**Updating:** install the newer APK over the one you have; your widgets, plugins and settings stay. It installs beside
+[Mirmire](https://github.com/Mirmire-Launcher/mirmire) and doesn't share data with it.
+
+## Getting started
+
+1. Open **Mirmire Dashboard**. It starts with a clock and a weather widget: tap the weather to choose your city.
+2. Press the **settings** button, then **Browse plugins**, and pick a widget for one of your services. It shows what
+   the plugin can do before it installs, then puts it on the board. Select the new widget to connect it to your server.
+3. **Long-press** any widget to edit the board: drag widgets to move them, drag their edges to resize them, select one
+   for its options, or press **Add widget**.
+4. To make it your home screen, open **Settings › Use as the home screen** and choose Mirmire Dashboard. The **apps**
+   button in the top bar lists every app on the device.
+
+For Home Assistant widgets, connect once in **Settings › Home Assistant** with your server's address and a
+long-lived access token (in Home Assistant: your profile › Security).
 
 ## What it does
 
@@ -27,9 +44,11 @@ install it. Android 8.0 or newer.
 ## Writing a widget
 
 Widgets are small web pages with a `plugin.json`, the same as Mirmire's: see
-[Creating plugins](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/PLUGINS.md) and the
+[Make plugins](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/PLUGINS.md) and the
 [plugin catalog](https://github.com/Mirmire-Launcher/mirmire-plugins). Plugins that only use `internet`, `system` or
-`homeassistant` run in both apps.
+`homeassistant` run in both apps; [Plugins in Mirmire Dashboard](https://github.com/Mirmire-Launcher/mirmire/blob/main/docs/PLUGINS.md#plugins-in-mirmire-dashboard)
+has the details. Plugins that need Mirmire's game library (`library`, `achievements`, `ai`, `emulators`, `romm`) and
+Big Picture styles are Mirmire only.
 
 ## Source
 
