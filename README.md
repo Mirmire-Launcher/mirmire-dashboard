@@ -52,6 +52,7 @@ It's the widget board from [Mirmire](https://github.com/Mirmire-Launcher/mirmire
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/plex/icon.png" width="48" height="48" alt="Plex">
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/nas/icon.png" width="48" height="48" alt="NAS">
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/proxmox/icon.png" width="48" height="48" alt="Proxmox">
+  <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/arr/icon.png" width="48" height="48" alt="Sonarr and Radarr">
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/tailscale/icon.png" width="48" height="48" alt="Tailscale">
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/openwrt/icon.png" width="48" height="48" alt="OpenWrt">
   <img src="https://raw.githubusercontent.com/Mirmire-Launcher/mirmire-plugins/main/plugins/vitals/icon.png" width="48" height="48" alt="Vitals">
@@ -67,6 +68,7 @@ It's the widget board from [Mirmire](https://github.com/Mirmire-Launcher/mirmire
 | **[Jellyfin](https://github.com/Mirmire-Launcher/mirmire-plugins#jellyfin)** and **[Plex](https://github.com/Mirmire-Launcher/mirmire-plugins#plex)** | Who's watching what, direct or transcoding, what was added last and how big the library is |
 | **[NAS](https://github.com/Mirmire-Launcher/mirmire-plugins#nas)** | Synology or TrueNAS: processor, memory and how full it is, the network as a graph, each drive's health and temperature |
 | **[Proxmox](https://github.com/Mirmire-Launcher/mirmire-plugins#proxmox)** | One node or a cluster: CPU, memory and storage, and every virtual machine and container |
+| **[Sonarr and Radarr](https://github.com/Mirmire-Launcher/mirmire-plugins#sonarr--radarr)** | What's downloading and when it's done, what's coming up, Jellyseerr requests, what was added and what's missing, with Lidarr, Prowlarr, qBittorrent and SABnzbd too |
 | **[Tailscale](https://github.com/Mirmire-Launcher/mirmire-plugins#tailscale)** | Your Tailscale or Headscale devices: which are online, when the others were last seen, and keys about to expire |
 | **[OpenWrt](https://github.com/Mirmire-Launcher/mirmire-plugins#openwrt)** | Your router: download and upload right now, whether the internet is up, and every device connected |
 | **[Vitals](https://github.com/Mirmire-Launcher/mirmire-plugins#vitals)** | A live monitor of the device itself in four styles: processor, graphics, memory, storage and temperatures |
