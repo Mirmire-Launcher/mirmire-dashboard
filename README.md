@@ -90,7 +90,7 @@ Get the latest APK from [Releases](https://github.com/Mirmire-Launcher/mirmire-d
 ## Getting started
 
 1. Open **Mirmire Dashboard**. It starts with a clock and a weather widget: tap the weather to choose your city.
-2. Press the **settings** button, then **Browse plugins**, and pick a widget for one of your services. It shows what the plugin can do before it installs, then puts it on the board. Select the new widget to connect it to your server.
+2. Press the **settings** button, then **Store**, and pick a widget for one of your services. It shows what the plugin can do before it installs, then puts it on the board. Select the new widget to connect it to your server.
 3. **Long-press** any widget to edit the board: drag widgets to move them, drag their edges to resize them, select one for its options, or press **Add widget**.
 4. To make it your home screen, open **Settings › Use as the home screen** and choose Mirmire Dashboard. The **apps** button in the top bar lists every app on the device.
 
